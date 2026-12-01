@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// User site (surya-reddy21.github.io) is served from the domain root.
+// Project site: https://surya-reddy21.github.io/Portfolio/
 export default defineConfig({
-  base: '/',
+  base: '/Portfolio/',
   plugins: [react()],
 });
