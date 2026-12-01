@@ -81,8 +81,7 @@ export const profile: Profile = {
   resumeFile: 'resume.pdf',
   social: {
     github: 'https://github.com/Surya-Reddy21',
-    // TODO: replace with the real LinkedIn handle before deploying.
-    linkedin: 'https://linkedin.com/in/YOUR-LINKEDIN-HANDLE',
+    linkedin: 'https://www.linkedin.com/in/surya-modiyam-01935b324/',
     // TODO: confirm the exact Instagram handle for SuryaReddy.AI.
     instagram: 'https://www.instagram.com/suryareddy.ai/',
   },
